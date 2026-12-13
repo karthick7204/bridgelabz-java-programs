@@ -4,6 +4,7 @@ public class problem1 {
         int b = 20;
 
         System.out.println(a + b);
+
     }
 
 }
