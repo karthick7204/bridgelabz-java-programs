@@ -5,5 +5,4 @@ public class problem1 {
 
         System.out.println(a + b);
     }
-
 }
